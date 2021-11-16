@@ -1,0 +1,1 @@
+All Rights Reserved by Asano Junior and Senior High School/Uchikoshi-fes 2021
